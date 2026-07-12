@@ -1,10 +1,10 @@
-Snake Game | Start the Game
+Snake Game | Start Game
 
 A snake game design built using Java Swing.
 
 --- What Makes It Special
 
-Instead of the basic square-to-square movement, Start the Game is designed for a modern and responsive gameplay experience:
+Instead of the basic square-to-square movement, Start Game is designed for a modern and responsive gameplay experience:
 
 Smooth Movement: The snake doesn't move abruptly from square to square. The display runs in a separate loop at 60 frames per second, independent of the game's logic cycle, ensuring smooth movement.
 

@@ -2,7 +2,7 @@ Snake Game | Start Game
 
 A snake game design built using Java Swing.
 
---- What Makes It Special
+What Makes It Special
 
 Instead of the basic square-to-square movement, Start Game is designed for a modern and responsive gameplay experience:
 
@@ -38,7 +38,7 @@ SnakeGame.java: The game engine. This program manages state logic, motion physic
 
 Tip: Want a different look? You can easily switch from the cyberpunk purple/cyan theme by modifying the panel constants at the top of the SnakeGame.java file.
 
---- Prerequisites
+Prerequisites
 
 Java 17 or later is required, as the code relies on modern Java features such as switch expressions and registers.
 
